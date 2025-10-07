@@ -1,0 +1,5 @@
+../Core/Src/ESP8266_STM32.c:10:16:ESP_Init	16	static
+../Core/Src/ESP8266_STM32.c:40:16:ESP_ConnectWiFi	168	static
+../Core/Src/ESP8266_STM32.c:80:25:ESP_GetConnectionState	4	static
+../Core/Src/ESP8266_STM32.c:85:23:ESP_GetIP	48	static
+../Core/Src/ESP8266_STM32.c:144:23:ESP_SendCommand	40	static
