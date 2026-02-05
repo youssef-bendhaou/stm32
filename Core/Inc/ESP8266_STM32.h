@@ -73,12 +73,16 @@ ESP8266_Status ESP_Init(void);
 ESP8266_Status ESP_ConnectWiFi(const char *ssid, const char *password, char *ip_buffer, uint16_t buffer_len);
 ESP8266_ConnectionState ESP_GetConnectionState(void);
 ESP8266_Status ESP_CheckTCPConnection(void);
+ESP8266_Status ESP_SendCommand(char *cmd, const char *ack, uint32_t timeout);
 
 ESP8266_Status ESP_SendToThingSpeak(const char *apiKey, float val1, float val2, float val3);
 
 ESP8266_Status ESP_MQTT_Connect(const char *broker, uint16_t port, const char *clientID, const char *username, const char *password, uint16_t keepalive);
 ESP8266_Status ESP_MQTT_Publish(const char *topic, const char *message, uint8_t qos);
 ESP8266_Status ESP_MQTT_Ping(void);
+ESP8266_Status ESP_MQTT_Subscribe(const char *topic, uint8_t qos);
+ESP8266_Status ESP_MQTT_HandleIncoming(char *topic_buffer, uint16_t topic_buf_len, char *msg_buffer, uint16_t msg_buf_len);
+
 /* ------------------------------------- */
 
 

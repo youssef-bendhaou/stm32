@@ -1,0 +1,9 @@
+../Core/Src/bootloader.c:10:6:Bootloader_CheckAndUpdate	3
+../Core/Src/bootloader.c:41:6:Flash_EraseSector	1
+../Core/Src/bootloader.c:58:6:Flash_Write	2
+../Core/Src/bootloader.c:73:10:Calculate_CRC	1
+../Core/Src/bootloader.c:86:9:Bootloader_VerifyCRC	1
+../Core/Src/bootloader.c:96:13:Set_UpdateFlag	1
+../Core/Src/bootloader.c:104:13:Clear_UpdateFlag	1
+../Core/Src/bootloader.c:112:16:Get_UpdateFlag	1
+../Core/Src/bootloader.c:120:6:Bootloader_JumpToApplication	1
